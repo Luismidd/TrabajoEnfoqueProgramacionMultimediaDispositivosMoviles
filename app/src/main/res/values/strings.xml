@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Conversion Unidades</string>
+
+
+    <!-- Etiquetas de interfaz -->
+    <string name="texto_tv_resultadoguardado">Último resultado guardado:</string>
+    <string name="texto_rdb_longitud">Longitud:</string>
+    <string name="texto_rdb_peso">Peso:</string>
+    <string name="texto_rdb_temperatura">Temperatura:</string>
+    <string name="texto_edtext_ingresevalor">Ingrese valor numérico</string>
+    <string name="texto_chb_decimales">Decimales</string>
+    
+
+    <!-- Opciones de conversión -->
+    <string-array name="opciones_spinner_longitud">
+        <item>m —> Km</item>
+        <item>Km —> m</item>
+    </string-array>
+
+    <string-array name="opciones_spinner_peso">
+        <item>gr —> Kg</item>
+        <item>Kg —> gr</item>
+    </string-array>
+
+    <string-array name="opciones_spinner_temperatura">
+        <item>ºC —> ºF</item>
+        <item>ºF —> ºC</item>
+    </string-array>
+    
+    <!-- Botones -->
+    <string name="texto_btn_calcular">Calcular</string>
+    <string name="texto_btn_guardar">Guardar</string>
+    <string name="texto_btn_mostrar">Mostrar</string>
+    <string name="texto_btn_limpiar">Limpiar</string>
+    
+    <!-- Mensajes -->
+    <string name="mensaje_error_ingresar_valor">"Por favor, ingrese un valor"</string>
+    <string name="mensaje_error_valor_numerico">"Valor numérico no válido"</string>
+    <string name="mensaje_error_seleccionar_conversion">"Seleccione un tipo de conversión"</string>
+    <string name="mensaje_error_no_hay_resultado">"No hay resultado para guardar"</string>
+    <string name="mensaje_error_no_hay_guardado">"Ninguno"</string>
+    <string name="mensaje_exito_guardar">"Resultado guardado correctamente"</string>
+    <string name="mensaje_exito_limpiar">"Campos borrados"</string>
+
+
+
+
+</resources>

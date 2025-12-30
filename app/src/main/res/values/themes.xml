@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ConversionUnidades" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!--<item name="colorPrimary">@color/amarillo</item>-->
+
+        <!--<item name="colorControlActivated">@color/amarillo</item>-->
+
+
+        <!--<item name="colorOnSurfaceVariant">@color/amarillo</item>-->
+    </style>
+
+    <style name="Theme.ConversionUnidades" parent="Base.Theme.ConversionUnidades" />
+
+    <!-- Nuevo estilo específico para el CheckBox Amarillo -->
+    <style name="EstiloCheckboxAmarillo" parent="Widget.Material3.CompoundButton.CheckBox">
+        <!-- Color cuando está marcado (Activado) -->
+        <item name="colorControlActivated">@color/amarillo</item>
+        <item name="colorPrimary">@color/amarillo</item>
+        <item name="colorSecondary">@color/amarillo</item>
+
+        <!-- Color del borde cuando está DESMARCADO (Vacío) -->
+        <!-- Para Material 3: Controla el borde del checkbox desmarcado -->
+        <item name="colorOnSurfaceVariant">@color/amarillo</item>
+        <!-- Para versiones anteriores: -->
+        <item name="colorControlNormal">@color/amarillo</item>
+    </style>
+</resources>
